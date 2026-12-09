@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application form</title>
+</head>
+<body>
+    <center>
+        <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuYVTpB0GeaObYMTONx5ib5Ktk5Cu5dWrs03qcS8loJw&s=10
+        alt="College Logo"
+             width="120"
+             height="120">
+
+        <h1>LICERIA UNIVERSITY</h1>
+
+        <h2>APPLICATION FORM</h2>
+
+        <p>
+            Welcome to LICERIA University.
+            Apply for your desired course.
+        </p>
+
+    </center>
+
+    <hr>
+
+    <form method="post" action="#">
+
+        <h2>Personal Information</h2>
+        <label>Full Name:</label>
+        <input type="text" name="fullname"
+               placeholder="Enter your full name">
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email"
+               placeholder="Enter your email">
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone"
+               placeholder="Enter phone number">
+        <br><br>
+
+        <label>Address:</label>
+        <br>
+        <textarea name="address" rows="4" cols="30"
+                  placeholder="Enter your address"></textarea>
+        <br><br>
+
+        <hr>
+        <h2>Educational Information</h2>
+        <label>10th Mark:</label>
+        <input type="number" name="tenth">
+        <br><br>
+
+        <label>12th Mark:</label>
+        <input type="number" name="twelfth">
+        <br><br>
+
+        <label>Course:</label>
+        <select name="course">
+            <option value="">Select Course</option>
+            <option>B.Sc Computer Science</option>
+            <option>B.Sc Computer Science with AI</option>
+            <option>BCA</option>
+            <option>B.Com</option>
+            <option>B.Sc Mathematics</option>
+        </select>
+        <br><br>
+
+        <label>Upload Photo:</label>
+        <input type="file" name="photo">
+        <br><br>
+
+        <hr>
+        <h2>Declaration</h2>
+        <input type="checkbox" name="declaration">
+        I declare that the above information is true.
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
